@@ -2,22 +2,23 @@
 desisim change log
 ==================
 
-0.39.3 (unreleased)
+0.40.1 (unreleased)
+-------------------
+
+* No changes yet.
+
+0.40.0 (2026-11-30)
 -------------------
 
 * Lya coverage of a data release: ``build_lya_coverage`` and
   ``gen_qso_catalog --lya-coverage`` give the mock Lya quasar targets the
   footprint, completeness and exposure times of the data; without a coverage
   file the previous tiles method is still the default (PR `#605`_).
-
-.. _`#605`: https://github.com/desihub/desisim/pull/605
-
 * Faster and lower-memory ``quickquasars``: batched metals and resampling,
   compiled SIMQSO template pieces, a single multi-band ``Spectra`` per healpix,
   and new optional ``--fiber-chunk`` and ``--mem-per-worker`` controls. Worker
   failures now stop the run at once, and ``numba`` is declared as a dependency
   (PR `#604`_).
-
 * ``quickquasars --dla`` always adds the higher-order Lyman lines and Lyman
   continuum of the DLAs; use 0.39.2 or earlier for Lya-only DLAs (PR `#606`_).
 * HCDs are decoupled from the metals. **Output of** ``--dla`` **changes**; use
@@ -37,6 +38,7 @@ desisim change log
   --raw-mock``; command lines that use them now fail (PR `#607`_).
 
 .. _`#604`: https://github.com/desihub/desisim/pull/604
+.. _`#605`: https://github.com/desihub/desisim/pull/605
 .. _`#606`: https://github.com/desihub/desisim/pull/606
 .. _`#607`: https://github.com/desihub/desisim/pull/607
 
